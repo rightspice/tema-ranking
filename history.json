@@ -1,0 +1,26 @@
+[
+ {
+  "date": "2026-12-18",
+  "ranks": {
+   "Cybersecurity": 1,
+   "Digital Health": 2,
+   "AI Software": 3,
+   "Tankers / Shipping": 4,
+   "Energy / Refining": 5,
+   "Quantum (spekulativ)": 6,
+   "Semi Equipment": 7,
+   "AI Storage / Memory": 8,
+   "AI / Defense hardware": 9,
+   "AI Optical / Infra / Timing": 10,
+   "AI Servers": 11,
+   "Space / Defense": 12,
+   "Data Center Infra": 13,
+   "Copper / Zinc": 14,
+   "Fintech": 15,
+   "Silver / Precious": 16,
+   "AI Power Infra": 17,
+   "AI Cloud / Neocloud": 18,
+   "Rare Earths / Critical Minerals": 19
+  }
+ }
+]
