@@ -1,19 +1,20 @@
 📊 Temarankning 2026-12-19
-M: 🟡 Blandat/svagt (minst ett index under 50d eller 200d)
+🟡 Blandat eller svagt: minst ett av SPY/QQQ under 50d eller 200d
 
+Sektorer:
+1. Health Care (XLV) +7,3 %
+2. Consumer Staples (XLP) +5,6 %
+3. Communication Services (XLC) +4,2 %
+4. Real Estate (XLRE) +2,5 %
+5. Consumer Discretionary (XLY) +2,3 %
+
+Teman:
 1. Cybersecurity +47,2 %
 2. Digital Health +47,0 %
 3. AI Software +24,3 %
 4. Tankers / Shipping +10,6 %
 5. Quantum (spekulativ) −2,2 %
-…
-18. AI Cloud / Neocloud −32,5 %
-19. Rare Earths / Critical Minerals −52,8 %
 
-🔭 Radar:
-🟢 SCREEN THIS CIBR (Cybersecurity)
-🟡 WATCH XLV (Health Care)
-🟡 WATCH IGV (Software)
-🟡 WATCH XLP (Consumer Staples)
-🟢 SCREEN THIS XBI (Biotech)
-🟡 WATCH XLC (Communication Services)
+Aktier (Neutral-läge): S, TENB, ZS, PANW, PLTR
+
+Radar: CIBR 🟢 SCREEN THIS, IGV 🟡 WATCH, XBI 🟢 SCREEN THIS

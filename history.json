@@ -45,6 +45,19 @@
    "AI Power Infra": 17,
    "AI Cloud / Neocloud": 18,
    "Rare Earths / Critical Minerals": 19
+  },
+  "sectors": {
+   "XLV": 1,
+   "XLP": 2,
+   "XLC": 3,
+   "XLRE": 4,
+   "XLY": 5,
+   "XLE": 6,
+   "XLU": 7,
+   "XLF": 8,
+   "XLB": 9,
+   "XLI": 10,
+   "XLK": 11
   }
  }
 ]
