@@ -22,5 +22,29 @@
    "AI Cloud / Neocloud": 18,
    "Rare Earths / Critical Minerals": 19
   }
+ },
+ {
+  "date": "2026-12-19",
+  "ranks": {
+   "Cybersecurity": 1,
+   "Digital Health": 2,
+   "AI Software": 3,
+   "Tankers / Shipping": 4,
+   "Quantum (spekulativ)": 5,
+   "Energy / Refining": 6,
+   "Semi Equipment": 7,
+   "Space / Defense": 8,
+   "AI / Defense hardware": 9,
+   "AI Optical / Infra / Timing": 10,
+   "Fintech": 11,
+   "Copper / Zinc": 12,
+   "AI Storage / Memory": 13,
+   "Data Center Infra": 14,
+   "AI Servers": 15,
+   "Silver / Precious": 16,
+   "AI Power Infra": 17,
+   "AI Cloud / Neocloud": 18,
+   "Rare Earths / Critical Minerals": 19
+  }
  }
 ]
