@@ -1,22 +1,20 @@
-📊 Temarankning 2026-12-24
+📊 Temarankning 2026-12-25
 🟡 Blandat eller svagt: minst ett av SPY/QQQ under 50d eller 200d
 
 Sektorer:
-1. Communication Services (XLC) +9,7 % ▲1
-2. Health Care (XLV) +8,8 % ▼1
-3. Real Estate (XLRE) +5,6 % ▲3
-4. Consumer Discretionary (XLY) +5,6 % ▼1
-5. Energy (XLE) +5,3 %
+1. Communication Services (XLC) +9,5 %
+2. Health Care (XLV) +6,5 %
+3. Energy (XLE) +6,3 % ▲2
+4. Real Estate (XLRE) +5,9 % ▼1
+5. Consumer Staples (XLP) +5,2 % ▲1
 
 Teman:
-1. Digital Health +49,8 %
-2. Cybersecurity +48,9 %
-3. AI Software +26,5 %
-4. Tankers / Shipping +19,8 %
-5. Energy / Refining −1,7 % ▲1
+1. Cybersecurity +46,9 % ▲1
+2. Digital Health +40,9 % ▼1
+3. Tankers / Shipping +22,8 % ▲1
+4. AI Software +19,3 % ▼1
+5. Energy / Refining −4,1 %
 
-Aktier (Neutral-läge): S, TENB, HNGE, ZS, PANW
+Aktier (Neutral-läge): S, ZS, TENB, RBRK, PLTR
 
-Radar: CIBR 🟢 SCREEN THIS, IGV 🟡 WATCH, XBI 🟢 SCREEN THIS
-
-Ingen data: INTC
+Radar: CIBR 🟢 SCREEN THIS, IGV 🟡 WATCH, ITA 🟢 SCREEN THIS

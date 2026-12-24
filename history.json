@@ -133,5 +133,42 @@
    "XLB": 10,
    "XLK": 11
   }
+ },
+ {
+  "date": "2026-12-25",
+  "ranks": {
+   "Cybersecurity": 1,
+   "Digital Health": 2,
+   "Tankers / Shipping": 3,
+   "AI Software": 4,
+   "Energy / Refining": 5,
+   "AI Servers": 6,
+   "Space / Defense": 7,
+   "Quantum (spekulativ)": 8,
+   "Copper / Zinc": 9,
+   "Fintech": 10,
+   "AI Power Infra": 11,
+   "AI / Defense hardware": 12,
+   "Semi Equipment": 13,
+   "AI Storage / Memory": 14,
+   "Silver / Precious": 15,
+   "Data Center Infra": 16,
+   "AI Optical / Infra / Timing": 17,
+   "AI Cloud / Neocloud": 18,
+   "Rare Earths / Critical Minerals": 19
+  },
+  "sectors": {
+   "XLC": 1,
+   "XLV": 2,
+   "XLE": 3,
+   "XLRE": 4,
+   "XLP": 5,
+   "XLY": 6,
+   "XLU": 7,
+   "XLF": 8,
+   "XLI": 9,
+   "XLB": 10,
+   "XLK": 11
+  }
  }
 ]
