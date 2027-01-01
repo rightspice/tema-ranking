@@ -1,12 +1,12 @@
-📊 Temarankning 2027-01-01
+📊 Temarankning 2027-01-02
 🟡 Blandat eller svagt: minst ett av SPY/QQQ under 50d eller 200d
 
 Sektorer:
-1. Health Care (XLV) +6,5 % ▲1
-2. Energy (XLE) +6,1 % ▼1
+1. Health Care (XLV) +6,5 %
+2. Energy (XLE) +6,1 %
 3. Consumer Staples (XLP) +5,2 %
-4. Communication Services (XLC) +3,9 % ▲1
-5. Real Estate (XLRE) +3,7 % ▼1
+4. Communication Services (XLC) +3,9 %
+5. Real Estate (XLRE) +3,7 %
 
 Teman:
 1. Cybersecurity +44,0 %
